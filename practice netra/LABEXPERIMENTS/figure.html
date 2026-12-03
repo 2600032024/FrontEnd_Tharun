@@ -1,0 +1,73 @@
+<html>
+    <body>
+        <h2><Audio Example></h2>
+        <audio controls>
+            <source src="audio.mp3" type="audio/mpeg">
+            <source src="audio.ogg" type="audio/ogg">
+            Your browser does not support the audio element.
+        </audio>
+    </body>
+</html>
+<html>
+    <body>
+        <h2>Video Example</h2>
+        <video width="400" height="250" controls>
+            <source src="video.mp4" type="video/mp4">
+            <source src="video.ogg" type="video/ogg">
+
+            <track src="english.vtt"
+            kind="subtitles" srclang="en" label="English">
+            Your browser does not support the video tag.
+        </video>
+    </body>
+</html>
+<html>
+    <body>
+        <h2>iframe Example</h2>
+        <iframe src="https://kluniversity.in"
+        width="500"
+        height="300">
+        </iframe>
+    </body>
+
+</html>
+<!DOCTYPE html>
+<html>
+    <body>
+        <h2>PDF Example </h2>
+        <embed src="sample.pdf" type="application/pdf" width="500" height="400">  
+            PDF cannot be displayed.  
+    </body>
+    </html> 
+    <html>
+        <body>
+            <picture>
+                <source media="(max-width:1080px)" srcset="small.jpg">
+                <source media="(min-width:1081px)" srcset="large.jpg">
+                <img src="large.jpg" alt="Nature Image" width="500" height="300">
+            </picture>
+            <h2>Picture Example</h2>
+        </body>
+    </html>
+    <html>
+        <body>
+    <h2>Canvas Example</h2>
+    <canvas id="myCanvas" width="400" height="200" style="border:1px solid #000000;">
+        </canvas>   
+        <script>
+            var canvas = document.getElementById("myCanvas");
+            var ctx = canvas.getContext("2d");
+            ctx.fillStyle = "blue";
+            ctx.fillRect(50, 30, 150, 75);
+        </script>
+        </body>
+    </html>
+    <body>
+        <h2>Javascript Example</h2>
+        <p id ="result"></p>
+        <script>
+            let students=["Ravi","Kiran","sita","Raju"];
+            document.getElementById("result").innerHTML = students;
+        </script>
+    </body>
+    </html>

@@ -1,0 +1,129 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    background: #08111f;
+    color: #edf4ff;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+button {
+    background: #287ee8;
+    border: 0;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+button:hover {
+    background: #1765c3;
+}
+.topbar {
+    min-height: 82px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 15px 4%;
+    background: #111f34;
+    border-bottom: 1px solid #2a3d59;
+}
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.brand-logo {
+    background: #287ee8;
+    border-radius: 10px;
+    padding: 12px 16px;
+    font-size: 23px;
+    font-weight: bold;
+}
+.brand h1 {
+    color: #54a5ff;
+    letter-spacing: 3px;
+}
+.brand p {
+    font-size: 9px;
+    color: #91a8c5;
+}
+/* Navigation menu layout */
+nav {
+    display: flex;
+    gap: 20px;
+}
+nav a {
+    color: #aebed3;
+    text-decoration: none;
+    font-size: 13px;
+}
+nav a:hover {
+    color: #54a5ff;
+}
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #39d6a0;
+    font-size: 11px;
+}
+.online-dot {
+    width: 9px;
+    height: 9px;
+    background: #39d6a0;
+    border-radius: 50%;
+}
+
+.page {
+    padding: 35px 5%;
+}
+.page p {
+    color: #91a8c5;
+}
+
+.kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    width: 100%;
+    margin-bottom: 30px;
+    padding: 14px;
+    box-sizing: border-box;
+    align-items: stretch;
+}
+
+.kpi-card {
+    background: #15263d;
+    border: 1px solid #294563;
+    border-radius: 10px;
+    padding: 14px;
+    height: 140px;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+.kpi-card h4 {
+    color: #9db3cc;
+    font-size: 12px;
+    margin-top: 0;
+}
+
+.kpi-card h2 {
+    color: #4da0ff;
+    font-size: 24px;
+    margin-top: 28px;
+    margin-bottom: 10px;
+}
+
+.kpi-card p {
+    color: #a9bdd5;
+    font-size: 13px;
+    margin: 0;
+}
